@@ -1,0 +1,43 @@
+{
+  "name": "windsor-organic-traffic",
+  "displayName": "Windsor.ai for Organic Traffic",
+  "version": "0.1.0",
+  "description": "Report on organic search and website traffic from Claude through Windsor.ai. See Google Search Console clicks, impressions, CTR and position by query and page, branded and non-branded queries, and clicks from Google's generative AI features (AI Overviews, AI Mode and Discover); GA4 sessions, engagement and key events from organic search and AI assistants by landing page; Bing search performance from Bing Webmaster Tools; keyword rankings and backlinks from Semrush, Ahrefs, SE Ranking and Serpstat; and Core Web Vitals from PageSpeed Insights. Check how Google indexes a URL, find the pages behind a traffic drop, and manage Google Business Profile: reply to reviews, publish posts and update hours and listing details.",
+  "author": {
+    "name": "Windsor.ai",
+    "email": "support@windsor.ai",
+    "url": "https://windsor.ai"
+  },
+  "repository": "https://github.com/windsor-ai/claude-windsor-organic-traffic-plugin",
+  "homepage": "https://windsor.ai",
+  "documentationUrl": "https://github.com/windsor-ai/claude-windsor-organic-traffic-plugin#readme",
+  "supportUrl": "https://windsor.ai/contact-us/",
+  "privacyPolicyUrl": "https://windsor.ai/privacy-statement/",
+  "termsOfServiceUrl": "https://windsor.ai/terms-of-service/",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "seo",
+    "organic-search",
+    "organic-traffic",
+    "google-search-console",
+    "ga4",
+    "google-analytics",
+    "url-inspection",
+    "ai-overviews",
+    "ai-referral-traffic",
+    "google-business-profile",
+    "local-seo",
+    "bing-webmaster-tools",
+    "pagespeed",
+    "core-web-vitals",
+    "semrush",
+    "ahrefs",
+    "se-ranking",
+    "serpstat",
+    "keyword-rankings",
+    "backlinks",
+    "agency",
+    "mcp"
+  ],
+  "license": "MIT"
+}
